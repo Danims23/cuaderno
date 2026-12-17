@@ -1,5 +1,5 @@
 // Sube el número de VERSION cada vez que publiques cambios
-var VERSION='cuaderno-expresiones-v1.3';
+var VERSION='cuaderno-expresiones-v1.4';
 var FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
 // La versión nueva se descarga en su propia caché, pero no se usa hasta que el usuario acepte actualizar
 self.addEventListener('install',function(e){
