@@ -1,6 +1,6 @@
 {
- "name": "Cuaderno de expresiones",
- "short_name": "Expresiones",
+ "name": "Pocket English",
+ "short_name": "Pocket English",
  "description": "Repaso de phrasal verbs, idioms, collocations y preposiciones",
  "start_url": "./index.html",
  "scope": "./",
